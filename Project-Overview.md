@@ -1,8 +1,7 @@
-Project Overview
-Dan Walkes edited this page on Feb 27, 2023 · [10 revisions](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview/_history)
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
+# Project Overview
 
-Overview
+## Overview
+
 TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
 
 Target Build System
