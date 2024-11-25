@@ -35,7 +35,7 @@ N/A
 ## Source Code Organization
 
 Buildroot repository is hosted [here](https://github.com/cu-ecen-aeld/final-project-sbaidachni).
-Software project itself is going to be hosted [here]()
+Software project itself is going to be hosted [here](https://github.com/sbaidachni/linux_video_tracking)
 
 ## Team members
 
