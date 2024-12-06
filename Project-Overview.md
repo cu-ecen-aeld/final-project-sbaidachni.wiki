@@ -45,4 +45,7 @@ No additional team members are going to be involved.
 
 [Schedule Page](https://github.com/users/sbaidachni/projects/3/views/1?layout=table)
 
+## Student Video Demos
+[Video Demo Page](https://github.com/cu-ecen-aeld/final-project-sbaidachni/wiki/Sergii's-Final-Project-Video)
+
 
